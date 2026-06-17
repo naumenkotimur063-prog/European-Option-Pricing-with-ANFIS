@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.moex.com)",
+      "WebSearch",
+      "WebFetch(domain:fs.moex.com)",
+      "WebFetch(domain:smart-lab.ru)",
+      "WebFetch(domain:ftp.moex.com)",
+      "Bash(pip install:*)",
+      "Bash(python3 -c \":*)",
+      "Bash(pip3 --version)",
+      "Bash(pip --version)",
+      "Bash(py -m pip --version)",
+      "Bash(python -m pip install aiohttp)",
+      "Bash(where python:*)"
+    ]
+  }
+}

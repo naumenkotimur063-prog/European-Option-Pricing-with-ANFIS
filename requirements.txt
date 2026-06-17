@@ -1,0 +1,8 @@
+pandas
+requests
+numpy
+scikit-learn
+joblib
+matplotlib
+torch
+aiohttp
