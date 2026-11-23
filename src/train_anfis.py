@@ -1,11 +1,8 @@
 """
 Обучение ANFIS моделей оценки опционов Si.
 
-Запуск:
-    python train_anfis.py                  # обе модели (Call + Put)
-    python train_anfis.py --тип call       # только Call
-    python train_anfis.py --тип put        # только Put
-    python train_anfis.py --функций 2      # 2 MF на вход (16 правил, быстрее)
+Локальный запуск из корня репозитория: python src/main.py --шаг 3.
+При прямом запуске этого модуля используется Google Colab и Google Drive.
 
 Обучение:
   - Оптимизатор: Adam
@@ -57,7 +54,7 @@ def загрузить_данные(папка: str, тип: str) -> tuple[dict,
         if not os.path.exists(путь):
             raise FileNotFoundError(
                 f'Файл не найден: {путь}\n'
-                f'Сначала выполните: python data_prep.py'
+                f'Сначала выполните: python src/main.py --шаг 2'
             )
         df = pd.read_csv(путь)
         X = torch.FloatTensor(df[ПРИЗНАКИ_Н].values)

@@ -1,8 +1,10 @@
-pandas
-requests
-numpy
-scikit-learn
+aiohttp
 joblib
 matplotlib
+nest-asyncio
+numpy
+pandas
+requests
+scikit-learn
+scipy
 torch
-aiohttp

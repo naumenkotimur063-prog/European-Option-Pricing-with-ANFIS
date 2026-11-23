@@ -8,7 +8,7 @@ Put-call parity (европейские опционы):
 Выходные данные: путы_si_parity.csv     (OPTIONTYPE='P', цены из parity)
 
 Запуск в Colab:
-    !python parser_puts_parity.py
+    !python src/parser_puts_parity.py
 """
 
 import os
