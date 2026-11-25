@@ -1,0 +1,5 @@
+model,split,mae_points,rmse_points,mape_pct,r2
+Black-Scholes,test,412,830,185.3,0.721
+ANFIS,test,267,517,145.2,0.825
+ANFIS,train,628,1233,29.8,0.959
+ANFIS,validation,386,702,121.9,0.849

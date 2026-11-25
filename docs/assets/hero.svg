@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="380" viewBox="0 0 1400 380">
+<defs><linearGradient id="bg"><stop stop-color="#0c1424"/><stop offset="1" stop-color="#18314a"/></linearGradient></defs>
+<rect width="1400" height="380" rx="24" fill="url(#bg)"/>
+<g fill="none" stroke="#52dac0" stroke-width="3" opacity=".45">
+<path d="M870 290 Q970 -90 1070 290 M970 290 Q1070 -90 1170 290 M1070 290 Q1170 -90 1270 290"/>
+<path d="M840 290H1330" stroke="#9baec8" stroke-width="1"/></g>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="66" y="76" fill="#52dac0" font-size="18" letter-spacing="4">QUANTITATIVE RESEARCH / MOEX</text>
+<text x="62" y="159" fill="#e5edf8" font-size="60" font-weight="bold">Option Pricing</text>
+<text x="66" y="211" fill="#e5edf8" font-size="29">ANFIS · нейро-нечёткая модель цены</text>
+<text x="66" y="258" fill="#9baec8" font-size="20">Si / USD–RUB · PyTorch · MOEX ISS</text>
+<text x="66" y="330" fill="#ffcb77" font-size="19">6 признаков   /   64 правила в курсовой   /   740 948 наблюдений</text>
+</g></svg>
